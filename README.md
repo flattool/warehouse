@@ -68,7 +68,7 @@ git clone https://github.com/flattool/warehouse
 cd warehouse
 
 # Install build dependencies
-flatpak install org.flatpak.Builder org.gnome.Sdk//47 org.gnome.Platform//47 -y
+flatpak install org.flatpak.Builder org.gnome.Sdk//51 org.gnome.Platform//51 -y
 
 # Build and install Warehouse
 flatpak run org.flatpak.Builder _build ./build-aux/io.github.flattool.Warehouse.json --install --user --force-clean
