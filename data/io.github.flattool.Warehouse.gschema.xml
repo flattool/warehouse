@@ -2,10 +2,10 @@
 <schemalist gettext-domain="warehouse">
 	<schema id="io.github.flattool.Warehouse" path="/io/github/flattool/Warehouse/">
 		<key name="window-width" type="i">
-			<default>640</default>
+			<default>921</default>
 		</key>
 		<key name="window-height" type="i">
-			<default>480</default>
+			<default>535</default>
 		</key>
 		<key name="is-maximized" type="b">
 			<default>false</default>
