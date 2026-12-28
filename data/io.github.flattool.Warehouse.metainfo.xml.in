@@ -71,6 +71,22 @@
 		</screenshot>
 	</screenshots>
 	<releases>
+		<release version="2.3.0" date="2026-12-28">
+			<description translate="no">
+				<p>Changes</p>
+				<ul>
+					<li>Updated to GNOME 51 GTK Technologies</li>
+					<li>Added and updated translations</li>
+					<li>Builds now use appstreamcli instead of appstream-glib</li>
+				</ul>
+				<p>Bug Fixes</p>
+				<ul>
+					<li>Warehouse's launch file is now executable directly</li>
+					<li>Default window size now shows more information without needing to be resized</li>
+					<li>Fixed a crash that would occur when a distro does not have a VERSION info</li>
+				</ul>
+			</description>
+		</release>
 		<release version="2.2.0" date="2026-1-17">
 			<description translate="no">
 				<p>Changes</p>
